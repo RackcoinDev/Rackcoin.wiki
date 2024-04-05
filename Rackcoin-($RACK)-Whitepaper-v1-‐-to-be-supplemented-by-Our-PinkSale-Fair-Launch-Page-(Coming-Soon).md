@@ -44,27 +44,27 @@ Our roadmap outlines a series of ambitious milestones, set against a backdrop of
 
 Each phase is geared towards not only advancing Rackcoin's presence within the digital currency landscape but also nurturing a vibrant, inclusive community that thrives on shared interests and mutual respect.
 
-# **March: Community Building & Pre-Sale**
+**March: Community Building & Pre-Sale**
 
 Focus on building a strong, engaged community as a solid foundation.
 Finalize preparations for a 7-day PinkSale Fair Launch, ensuring equitable access for early supporters and underscoring security through our contract audit completion.
 
-# **April: DEX Launches & Early Exchange Partnerships**
+**April: DEX Launches & Early Exchange Partnerships**
 
 Launch on decentralized exchanges (DEXs) with optimized liquidity.
 Initiate early listings on select small centralized exchanges (CEXs) to increase accessibility.
 
-# **May: Expansion to Mid-Level DEXs & Media Engagement**
+**May: Expansion to Mid-Level DEXs & Media Engagement**
 
 Secure listings on established mid-level decentralized exchanges to enhance liquidity.
 Amplify project visibility through targeted crypto media engagement.
 
-# **June: Expansion to Larger Exchanges & Broad Media Coverage**
+**June: Expansion to Larger Exchanges & Broad Media Coverage**
 
 Extend listings to larger exchanges for wider market reach.
 Broaden media outreach to include traditional channels and secure a presence on CoinMarketCap.
 
-# **July: The Binance Objective**
+**July: The Binance Objective**
 
 Target a listing on Binance as a pivotal milestone, aiming for significant exposure and trading volume increase.
 
