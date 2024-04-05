@@ -15,6 +15,8 @@ Helmed by a mammary-loving filmmaker-turned-developer, Rackcoin is envisioned as
 
 ## **Tokenomics**
 
+**Contract Address:** GG2nieeJaimzxB7XpQg3DAw3NtXXq4anG3AfqoHEqNjU
+
 **Total Supply:** 1,000,000,000 $RACK
 
 **Fair Sale on Pinksale:** ~95% of the total supply, committed to a fair and transparent launch.
